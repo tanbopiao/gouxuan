@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/gouxuan",
+  "title": "钩玄 gouxuan",
+  "description": "Any file to clean Markdown: DOCX/XLSX/PPTX/ODT/EPUB/PDF/RTF/HTML/CSV/TSV/JSON/XML and more, zero-dependency single file with MCP stdio server.",
+  "version": "0.1.0",
+  "websiteUrl": "https://gitcode.com/zongyuangen/gouxuan",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "gouxuan",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/gouxuan",
+    "source": "github"
+  }
+}

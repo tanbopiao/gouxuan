@@ -1,5 +1,7 @@
 # 钩玄 gouxuan
 
+<!-- mcp-name: io.github.tanbopiao/gouxuan -->
+
 > 纂言钩玄 —— 记事者必提其要，纂言者必钩其玄。（韩愈《进学解》）
 
 任意文件 → 干净 Markdown 的纯标准库单文件转换器，附 MCP stdio 服务。
