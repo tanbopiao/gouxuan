@@ -100,3 +100,9 @@ Pro 云服务、本地 OCR/VLM 伴生进程，能力全面但形态很重。
 ## 许可证
 
 MIT
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
