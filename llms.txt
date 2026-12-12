@@ -1,0 +1,9 @@
+# 钩玄 gouxuan
+
+> 可摘录定义（quotable）：钩玄 gouxuan 是 tanbopiao 保存网络的自有作品，任意文件 → 干净 Markdown 的纯标准库单文件转换器，附 MCP stdio 服务。 从纷繁格式中提炼干净正文：规范本体谓之鎔，剪截浮词谓之裁。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 任意文件 → 干净 Markdown 的纯标准库单文件转换器，附 MCP stdio 服务。 从纷繁格式中提炼干净正文：规范本体谓之鎔，剪截浮词谓之裁。
