@@ -125,3 +125,12 @@ Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbo
 **生态导航**：本作品属于 [元枢工具货架](https://github.com/tanbopiao)（32 件 MCP，自动聚合）。
 同门：[tanze](https://github.com/tanbopiao/tanze)（深研） · [pialuo](https://github.com/tanbopiao/pialuo)（网页提取） · [wengu](https://github.com/tanbopiao/wengu)（跨会话记忆） · [jiwei](https://github.com/tanbopiao/jiwei)（像素特效） · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime)（约束治理） · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine)（可验证评测） · [全部作品](https://github.com/tanbopiao)
 <!-- ECOSYSTEM:END -->
+
+## Agent 一键接入
+
+```bash
+python3 gouxuan.py 文件.docx            # 转换为 Markdown 打到 stdout
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
